@@ -1,6 +1,6 @@
 Interface
 
-Main Screen
+## **Main Screen**
 
 The Player selects what they wish to do.
 Start the Game, End the Game go to the Library, change some Options of the game or learn how to play.
