@@ -28,7 +28,7 @@ Michael Shim - 7657161 - 7657161@student.swin.edu.au<br/>
 &nbsp;&nbsp;explosion.gif<br/>
 &nbsp;&nbsp;splash.gif<br/>
 &nbsp;&nbsp;credit_background<br/>
-&nbsp;&nbsp;options_background<br/>
+&nbsp;&nbsp;options_background<br/><br/>
 **Audio**<br/>
 &nbsp;&nbsp;fire.wav<br/>
 &nbsp;&nbsp;splash.wav<br/>
