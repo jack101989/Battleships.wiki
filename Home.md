@@ -1,7 +1,8 @@
 **1. Team and Title Details**
 
-Tom Stanton - 4150015 - 4150015@student.swin.edu.au                                                                       Yumin(Jack) Lin- 100024220 -100024220@student.swin.edu.au                  
-John Balkin - 1627724- 1627724@student.swin.edu.au                               
+Tom Stanton - 4150015 - 4150015@student.swin.edu.au
+Yumin(Jack) Lin- 100024220 -100024220@student.swin.edu.au
+John Balkin - 1627724- 1627724@student.swin.edu.au    
 Michael Shim - 7657161 - 7657161@student.swin.edu.au
 
 **2. Overview of the gameplay.**
@@ -19,5 +20,10 @@ Images
    battleship.jpg
    submarine.jpg
    destroyer.jpg
+   background.jpg
+   grid.jpg
+   menu_background.jpg
+   you_win.jpg
+   game_over.jpg
    
    
