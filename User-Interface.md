@@ -7,7 +7,7 @@ Start the Game, End the Game go to the Library, change some Options of the game 
 
 The Player changes Options of the game.
 
-## **Game Setup
+## **Game Setup**
 
 The Player selects units and places them on the grid.
 They enter their name and when ready to play they press the play button.
