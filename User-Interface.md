@@ -10,7 +10,7 @@ Game Setup
 
 ![](http://i.imgur.com/bSLDGT1.png)
 
-Player selects units and places them on the grid.
+The Player selects units and places them on the grid.
 They enter their name and when ready to play they press the play button.
 
 
@@ -18,7 +18,7 @@ Game Screen
 
 ![](http://i.imgur.com/bSLDGT1.png)
 
-Player presses the a title on grind to attack.
+The Player presses a tile on grid to attack.
 A Waiting text will appear stopping the player from pressing anything on the screen but the exit button.
 
 
@@ -30,4 +30,4 @@ Library
 
 ![](http://i.imgur.com/WHRdflp.png)
 
-Player bowers through all the different ships the game has.
+Player goes through all the different ships the game has.
