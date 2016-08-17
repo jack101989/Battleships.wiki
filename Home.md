@@ -4,10 +4,6 @@ Yumin(Jack) Lin- 100024220 -100024220@student.swin.edu.au<br/>
 John Balkin - 1627724- 1627724@student.swin.edu.au    <br/>
 Michael Shim - 7657161 - 7657161@student.swin.edu.au<br/>
 
-## **2. Overview of the gameplay.**
-
-## **3. Game screens and flow.**
-
 ## **4. User Interface**
 
 Main Screen
