@@ -30,9 +30,6 @@ Library
 
 The Player goes through all the different ships the game has.
 
-## **5. Gameplay**
-
-
 
    
    
