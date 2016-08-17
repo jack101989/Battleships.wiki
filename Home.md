@@ -1,21 +1,21 @@
-**1. Team and Title Details**
+## **1. Team and Title Details**
 
 Tom Stanton - 4150015 - 4150015@student.swin.edu.au<br/>
 Yumin(Jack) Lin- 100024220 -100024220@student.swin.edu.au<br/>
 John Balkin - 1627724- 1627724@student.swin.edu.au    <br/>
 Michael Shim - 7657161 - 7657161@student.swin.edu.au<br/>
 
-**2. Overview of the gameplay.**
+## **2. Overview of the gameplay.**
 
-**3. Game screens and flow.**
+## **3. Game screens and flow.**
 
-**4. User Interface**
+## **4. User Interface**
 
-**5. Gameplay**
+## **5. Gameplay**
 
-**6. Assets:**
+## **6. Assets:**
 
-Images
+**Images**
    aircraft_carrier.jpg<br/>
    battleship.jpg<br/>
    submarine.jpg<br/>
@@ -29,7 +29,7 @@ Images
    splash.gif<br/>
    credit_background<br/>
    options_background<br/>
-Audio
+**Audio**
    fire.wav<br/>
    splash.wav<br/>
    music.wav<br/>
