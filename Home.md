@@ -16,14 +16,14 @@ Michael Shim - 7657161 - 7657161@student.swin.edu.au
 **6. Assets:**
 
 Images
-   aircraft_carrier.jpg
-   battleship.jpg
-   submarine.jpg
-   destroyer.jpg
-   background.jpg
-   grid.jpg
-   menu_background.jpg
-   you_win.jpg
-   game_over.jpg
+   aircraft_carrier.jpg<br/>
+   battleship.jpg<br/>
+   submarine.jpg<br/>
+   destroyer.jpg<br/>
+   background.jpg<br/>
+   grid.jpg<br/>
+   menu_background.jpg<br/>
+   you_win.jpg<br/>
+   game_over.jpg<br/>
    
    
