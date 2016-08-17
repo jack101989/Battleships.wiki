@@ -1,4 +1,4 @@
-**This is the home page of our Battleship project**<br/>
+**This is the home page of our Battleship project**<br/><br/>
 **The A team members**<br/>
 Tom Stanton - 4150015 - 4150015@student.swin.edu.au<br/>
 Yumin(Jack) Lin- 100024220 -100024220@student.swin.edu.au<br/>
