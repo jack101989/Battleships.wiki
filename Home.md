@@ -25,5 +25,20 @@ Images
    menu_background.jpg<br/>
    you_win.jpg<br/>
    game_over.jpg<br/>
+   explosion.gif<br/>
+   splash.gif<br/>
+   credit_background<br/>
+   options_background<br/>
+Audio
+   fire.wav<br/>
+   splash.wav<br/>
+   music.wav<br/>
+   you_win.wav<br/>
+   game_over.wav<br/>
+   button_hover.wav<br/>
+   press_button.wav<br/>
+   place_ship.wav<br/>
+   
+
    
    
