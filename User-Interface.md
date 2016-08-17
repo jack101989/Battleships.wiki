@@ -8,7 +8,7 @@ Main Screen
 
 Game Setup
 
-![](http://i.imgur.com/bSLDGT1.png)
+
 
 The Player selects units and places them on the grid.
 They enter their name and when ready to play they press the play button.
@@ -16,10 +16,9 @@ They enter their name and when ready to play they press the play button.
 
 Game Screen
 
-![](http://i.imgur.com/bSLDGT1.png)
 
-The Player presses a tile on grid to attack.
-A Waiting text will appear stopping the player from pressing anything on the screen but the exit button.
+The Player presses a tile on grid, after which A Waiting text will appear stopping the player from pressing anything on the screen but the exit button. After the waiting text is gone Player presses another tile.
+Player repeats steps until LOSE or WIN appears on the screen.
 
 
 How to Play
@@ -28,6 +27,4 @@ How to Play
 
 Library
 
-![](http://i.imgur.com/WHRdflp.png)
-
-Player goes through all the different ships the game has.
+The Player goes through all the different ships the game has.
