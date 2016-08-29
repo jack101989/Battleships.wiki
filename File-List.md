@@ -1,5 +1,8 @@
+## Source File Listing ##
 
-**DeploymentController.vb	**
+###__No file is redundant. All files are necessary for the program to build and run correctly__###
+
+**DeploymentController.vb**
 The DeploymentController controls the players actions during the deployment phase.
 
 **DiscoveryController.vb**	The battle phase is handled by the DiscoveryController.	
