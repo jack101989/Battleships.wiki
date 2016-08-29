@@ -1,2 +1,1 @@
-Are some files (code or resources) not being used or not needed?
-Create a list and share on wiki. 
+**_There are no unused source files or resources in the project. All files are necessary for the program to build and run correctly._**
