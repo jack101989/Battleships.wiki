@@ -1,6 +1,8 @@
 #Source File Listing#
 
-###__No file is redundant. All files are necessary for the program to build and run correctly__###
+**__No file is redundant. All files are necessary for the program to build and run correctly__**
+
+
 
 **DeploymentController.vb**
 The DeploymentController controls the players actions during the deployment phase.
