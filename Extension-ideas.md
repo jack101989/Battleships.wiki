@@ -1,1 +1,9 @@
-Extension ideas
+# Extension ideas:
+*  Cheat mode - This feature was created to aid debugging as well as a features the user may want to use. By holding a button during the discovery screen, the player’s discovery grid will show the positions of the AI’s ships. This feature is expected to take 2 hours to implement
+* Display Score during playing - This simply displaces the player’s current score on the left while they play. Users trying to defeat a high score will find this useful. This feature is expected to take 2 hours to implement
+* Music Change - From feedback from developers and players, many found the music annoying. Changing the music will keep more users happy. This feature is expected to take 2 hours to implement.
+* Varying AI difficulty - This feature was a planned feature that the original developers wanted to implement. Varying AI difficulty will allow the user to choose between easy, medium or hard AI difficulty. Easy AI will fire at random even if it hits the players ship, medium will fire randomly until it hits a ship then will attempt to find the remaining by searching the surrounding blocks; hard AI will do the same as medium until it hits and logically guess the orientation of ship.  This feature is expected to take 4 hours to implement.
+* Multiplayer - Players will be able to fight against their friends online or together in the same room.
+*Theme Changes - Players will be able to change the theme of the game. Possible themes include a Space theme, Mad Max theme and more.
+* New Ship types and shapes - Players can choose to play with unique ship types; shapes like Tetris blocks can be placed on screen to change up the game.
+* Foreign Objects on the grid - During the discovery stage, players may find foreign objects such as sea mines, various types of power ups that can change the game. (E.g. If a player hits a sea mine causes the adjacent squares to be hit as well, if a ship is within the surrounding, the player who shot is notified that a hit was detected but is not shown which square.
