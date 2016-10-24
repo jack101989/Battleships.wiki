@@ -27,7 +27,7 @@ The Player looks at High Score table
 
 ## **Music**
 
-The Player goes through all the different ships the game has.
+The Player goes through all the different Background music the game has.
 
 ## **QUIT**
 
